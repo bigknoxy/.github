@@ -6,7 +6,7 @@ Org-wide GitHub Actions for bigknoxy repositories.
 
 One reusable workflow every repo calls instead of maintaining its own scanner list.
 Jobs: gitleaks, dependency-review (PRs), CodeQL, language-native dependency audit,
-trivy filesystem + image scan (when `has_docker`). Every third-party action is pinned
+trivy filesystem + image scan (when `has_docker`; only CRITICAL/HIGH block or upload). Every third-party action is pinned
 to a commit SHA and bumped by Dependabot here, so a bump lands once for every repo.
 
 ### Caller (copy into `.github/workflows/security.yml`)

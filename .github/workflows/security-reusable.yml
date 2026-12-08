@@ -259,6 +259,7 @@ jobs:
           scan-ref: ${{ inputs.docker_context }}
           scanners: vuln,misconfig,secret
           severity: CRITICAL,HIGH
+          limit-severities-for-sarif: true
           ignore-unfixed: true
           exit-code: '1'
           format: sarif
@@ -285,6 +286,7 @@ jobs:
           scan-type: image
           image-ref: local/scan:${{ github.sha }}
           severity: CRITICAL,HIGH
+          limit-severities-for-sarif: true
           ignore-unfixed: true
           exit-code: '1'
           format: sarif
